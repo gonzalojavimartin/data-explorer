@@ -46,6 +46,10 @@
             "styles": [
               "src/styles.scss"
             ],
+            "allowedCommonJsDependencies": [
+              "jsvectormap",
+              "jsvectormap/dist/maps/world.js"
+            ],
             "scripts": [
                 "node_modules/jsvectormap/dist/js/jsvectormap.min.js"
             ]
